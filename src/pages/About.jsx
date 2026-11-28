@@ -37,6 +37,7 @@ import svr from '../assets/SV&R.png';
 import jkf from '../assets/JKF.png';
 import tafe from '../assets/TAFE.svg';
 import tvs from "../assets/TVS.png";
+import rassenseLogo from "../assets/rassense-logo.png";
 
 // import Kodivian Team members
 import Chairman from "../assets/chairman.jpeg";
@@ -66,7 +67,8 @@ const About = () => {
     ponpureLogo, tiCycleLogo, murugappaLogo, khazanaLogo,
     ezcloud, ionidea, eastman, sharatIndustriesLogo,
     dmccLogo, aavaBrandsLogo, tiMedicallogo,
-    Innoventure_logo, shanthigearslogo, stedmanlogo, teamlogo, lifecelllogo, svr, jkf, tafe, tvs
+    Innoventure_logo, shanthigearslogo, stedmanlogo, teamlogo, lifecelllogo, svr, jkf, tafe, tvs,
+    rassenseLogo
   ];
 
   const teamMembers = [

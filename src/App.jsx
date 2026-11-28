@@ -15,6 +15,7 @@ import Blog from "./pages/Blog";
 import Product from "./pages/Product";
 import Contact from "./pages/Contact";
 import ScanifyDetail from "./pages/ScanifyDetail";
+import RfqToPo from "./pages/RfqToPo";
 import Processbuilder from "./pages/Processbuilder";
 import Document from "./pages/Document";
 import SupportForge from "./pages/SupportForge";
@@ -125,6 +126,8 @@ function AppContent() {
               <Route path="/scanify-booking" element={<ScanifyBookingPage />} />
               <Route path="/product" element={<Product />} />
               <Route path="/scanify" element={<ScanifyDetail />} />
+              <Route path="/rfq-to-po" element={<RfqToPo />} />
+              <Route path="/rfq-to-po/*" element={<RfqToPo />} />
               <Route path="/processbuilder" element={<Processbuilder />} />
               <Route path="/supportforge" element={<SupportForge />} />
               <Route path="/document" element={<Document />} />

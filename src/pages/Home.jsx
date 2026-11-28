@@ -8,9 +8,10 @@ import Belowbar from "../components/Belowbar"; // Adjust the path if necessary
 
 // Import product images
 
-import icon3 from '../assets/scanifykodivianlogo.png';
+import icon3 from '../assets/scanify-3d-logo.png';
 import icon4 from '../assets/low-code.png';
 import icon5 from '../assets/SFicon.png';
+import reqImg from '../assets/rfq-icon.png';
 // Client Logo Imports
 import ponpureLogo from '../assets/ponpure.png';
 import tiCycleLogo from '../assets/tii-logo.png';
@@ -32,6 +33,7 @@ import jkf from '../assets/JKF.png';
 import svr from '../assets/SV&R.png';
 import tafe from '../assets/TAFE.svg';
 import tvs from '../assets/TVS.png';
+import rassenseLogo from '../assets/rassense-logo.png';
 
 
 // Make sure this path is correct for your project structure
@@ -63,7 +65,8 @@ const Home = () => {
     const clientLogos = [
         ponpureLogo, tiCycleLogo, murugappalogo, khazanaLogo, sharatIndustriesLogo,
         dmccLogo, aavaBrandsLogo, tiMedicallogo, Innoventure_logo,
-        shanthigearslogo, ezcloud, ionidea, eastman, stedmanlogo, teamlogo, lifecelllogo, svr, jkf, tafe, tvs
+        shanthigearslogo, ezcloud, ionidea, eastman, stedmanlogo, teamlogo, lifecelllogo, svr, jkf, tafe, tvs,
+        rassenseLogo
     ];
 
     // ⭐ Track Website Visitor
@@ -137,7 +140,7 @@ const Home = () => {
             {/* Product Carousel Section */}
             <section className="product-carousel-section p-0">
                 <Carousel className="bg-light product-carousel-custom">
-                    {/* Slide 1: Scanify */}
+                    {/* Slide 1: Scanify AI – AP / AR Automation */}
                     <Carousel.Item className="bg-light">
                         <Container fluid>
                             <Row className="align-items-center py-5">
@@ -145,21 +148,77 @@ const Home = () => {
                                     <img
                                         className="d-block mx-auto img-fluid product-icon"
                                         src={icon3}
-                                        alt="Scanify Process Icon"
+                                        alt="Scanify AI – AP / AR Automation"
                                     />
                                 </Col>
 
                                 <Col md={7} className="text-center text-md-start">
-                                    <h1 className="display-4 fw-bold text-violet text-center full-width-header ">Scanify: Intelligent Data Extraction via OCR</h1>
+                                    <h1 className="display-4 fw-bold text-violet text-center full-width-header">Scanify AI – AP / AR Automation</h1>
                                     <p className="lead product-description">
-                                        Uses advanced OCR technology to scan documents and extract accurate data instantly. It eliminates the need for manual input by capturing information directly from scanned images or PDFs. Once extracted, the data can be automatically stored or sent to any connected system, making data handling faster, error-free, and efficient.
+                                        AI-powered Intelligent Document Processing for accounts payable and receivable, including invoice extraction, validation, duplicate detection, PO–GRN–Invoice matching, and automated approval workflows.
                                     </p>
+                                    <div className="d-flex gap-3 justify-content-center justify-content-md-start pt-2">
+                                        <Button
+                                            variant="primary"
+                                            onClick={() => navigate('/scanify')}
+                                            style={{ backgroundColor: "#9400d3", borderColor: "#9400d3" }}
+                                            className="px-4 py-2 rounded-pill"
+                                        >
+                                            Explore AP / AR Solution
+                                        </Button>
+                                        <Button
+                                            variant="outline-dark"
+                                            onClick={handleOpenDemoPopup}
+                                            className="px-4 py-2 rounded-pill"
+                                        >
+                                            Book Demo
+                                        </Button>
+                                    </div>
                                 </Col>
                             </Row>
                         </Container>
                     </Carousel.Item>
 
-                    {/* Slide 2: Process Builder */}
+                    {/* Slide 2: Scanify AI – RFQ to PO Automation */}
+                    <Carousel.Item className="bg-light">
+                        <Container fluid>
+                            <Row className="align-items-center py-5">
+                                <Col md={4} className="text-center">
+                                    <img
+                                        className="d-block mx-auto img-fluid product-icon"
+                                        src={reqImg}
+                                        alt="Scanify AI – RFQ to PO Automation"
+                                    />
+                                </Col>
+
+                                <Col md={7} className="text-center text-md-start">
+                                    <h1 className="display-4 fw-bold text-violet text-center full-width-header">Scanify AI – RFQ to PO Automation</h1>
+                                    <p className="lead product-description">
+                                        Streamlining the procurement lifecycle from Request for Quotation (RFQ) to Purchase Order (PO), helping organisations improve procurement efficiency, reduce manual intervention, and enhance process visibility.
+                                    </p>
+                                    <div className="d-flex gap-3 justify-content-center justify-content-md-start pt-2">
+                                        <Button
+                                            variant="primary"
+                                            onClick={() => navigate('/rfq-to-po')}
+                                            style={{ backgroundColor: "#9400d3", borderColor: "#9400d3" }}
+                                            className="px-4 py-2 rounded-pill"
+                                        >
+                                            Explore Procurement Automation
+                                        </Button>
+                                        <Button
+                                            variant="outline-dark"
+                                            onClick={handleOpenDemoPopup}
+                                            className="px-4 py-2 rounded-pill"
+                                        >
+                                            Book Demo
+                                        </Button>
+                                    </div>
+                                </Col>
+                            </Row>
+                        </Container>
+                    </Carousel.Item>
+
+                    {/* Slide 3: Kodivian Low-Code / No-Code Platform */}
                     <Carousel.Item className="bg-light">
                         <Container fluid>
                             <Row className="align-items-center py-5">
@@ -167,21 +226,36 @@ const Home = () => {
                                     <img
                                         className="d-block mx-auto img-fluid product-icon"
                                         src={icon4}
-                                        alt="Scanify Process Icon"
+                                        alt="Kodivian Low-Code / No-Code Platform"
                                     />
                                 </Col>
 
                                 <Col md={7} className="text-center text-md-start">
-                                    <h1 className="display-4 fw-bold text-violet text-center full-width-header">Process Builder: Low-Code No-Code Workflow Automation</h1>
+                                    <h1 className="display-4 fw-bold text-violet text-center full-width-header">Kodivian Low-Code / No-Code Platform</h1>
                                     <p className="lead product-description">
-                                        Uses a no-code platform that lets you drag, drop, and design customized forms effortlessly. Beyond form creation, you can build full workflows within the same interface, assign actions, automate steps, and launch entire applications in one go. It's designed for speed, simplicity, and powerful workflow automation.
+                                        A flexible application development and process automation platform that enables organisations to build, customise, and automate business applications and workflows with minimal coding.
                                     </p>
+                                    <div className="d-flex gap-3 justify-content-center justify-content-md-start pt-2">
+                                        <Button
+                                            variant="primary"
+                                            onClick={() => navigate('/processbuilder')}
+                                            style={{ backgroundColor: "#9400d3", borderColor: "#9400d3" }}
+                                            className="px-4 py-2 rounded-pill"
+                                        >
+                                            Explore Low-Code Platform
+                                        </Button>
+                                        <Button
+                                            variant="outline-dark"
+                                            onClick={handleOpenDemoPopup}
+                                            className="px-4 py-2 rounded-pill"
+                                        >
+                                            Book Demo
+                                        </Button>
+                                    </div>
                                 </Col>
-
                             </Row>
                         </Container>
                     </Carousel.Item>
-
                 </Carousel>
             </section>
 

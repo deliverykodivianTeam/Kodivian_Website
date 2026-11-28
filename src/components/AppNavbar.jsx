@@ -166,14 +166,14 @@ const AppNavbar = () => {
                                     <div className="dropdown-menu-custom show desktop-only-dropdown">
                                         <div className="dropdown-product-grid">
                                             <NavLink to="/scanify" className="dropdown-product-item" onClick={() => handleProductLinkClick('/scanify')}>
-                                                <span>Scanify</span>
+                                                <span>Scanify AI – AP / AR</span>
+                                            </NavLink>
+                                            <NavLink to="/rfq-to-po" className="dropdown-product-item" onClick={() => handleProductLinkClick('/rfq-to-po')}>
+                                                <span>Scanify AI – RFQ to PO</span>
                                             </NavLink>
                                             <NavLink to="/processbuilder" className="dropdown-product-item" onClick={() => handleProductLinkClick('/processbuilder')}>
-                                                <span>Process Builder</span>
+                                                <span>Low-Code / No-Code Platform</span>
                                             </NavLink>
-                                            {/* <NavLink to="/SupportForge" className="dropdown-product-item" onClick={() => handleProductLinkClick('/SupportForge')}>
-                                                <span>Support Forge</span>
-                                            </NavLink> */}
                                         </div>
                                     </div>
                                 )}
@@ -199,12 +199,14 @@ const AppNavbar = () => {
                     </button>
                     <div className="dropdown-product-grid">
                         <NavLink to="/scanify" className="dropdown-product-item" onClick={() => handleProductLinkClick('/scanify')}>
-                            <span>Scanify</span>
+                            <span>Scanify AI – AP / AR</span>
+                        </NavLink>
+                        <NavLink to="/rfq-to-po" className="dropdown-product-item" onClick={() => handleProductLinkClick('/rfq-to-po')}>
+                            <span>Scanify AI – RFQ to PO</span>
                         </NavLink>
                         <NavLink to="/processbuilder" className="dropdown-product-item" onClick={() => handleProductLinkClick('/processbuilder')}>
-                            <span>Process Builder</span>
+                            <span>Low-Code / No-Code Platform</span>
                         </NavLink>
-
                     </div>
                 </div>
             )}

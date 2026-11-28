@@ -43,6 +43,8 @@ import bctBanner from "../assets/bct-partnership-banner.png";
 import bctBan from "../assets/bct-partnership-post.png";
 import teamAward from "../assets/team_award.jpg";
 import teamLunch from "../assets/team_lunch.jpg";
+import rassenseBanner from "../assets/rassense-partnership-banner.png";
+import rassenseLogo from "../assets/rassense-logo.png";
 
 
 
@@ -79,6 +81,7 @@ const initialPhotos = [
 
     { id: 201, url: bctBanner, title: "Strategic Reseller Partnership", category: "Partnership", date: "Aug 2026" },
     { id: 202, url: bctBan, title: "Strategic Reseller Partnership", category: "Partnership", date: "Aug 2026" },
+    { id: 203, url: rassenseBanner, title: "Rassense Strategic Partnership", category: "Partnership", date: "Nov 2026" },
 
     { id: 301, url: teamAward, title: "Kaizen Best Team Work Award", category: "Team", date: "April 2026" },
     { id: 302, url: teamLunch, title: "Team Outing Lunch", category: "Team", date: "Dec 2026" }
@@ -86,6 +89,175 @@ const initialPhotos = [
 
 // Events Data
 const eventsData = [
+    {
+        id: "rassense-partnership-case-study",
+        title: "Rassense Private Limited Partners with Kodivian to Automate Invoice Processing with Scanify AI and SAP S/4HANA",
+        subtitle: "Transforming Accounts Payable Operations Through AI-Powered Invoice Automation and Three-Way Matching",
+        date: "November 26, 2026",
+        category: "Partnerships",
+        summary: "Rassense Private Limited, one of India's largest contract catering and workplace dining leaders serving 3,25,000+ meals daily, partners with Kodivian Technologies to automate Accounts Payable invoice verification, three-way matching (PO-GRN-Invoice), and SAP S/4HANA integration using Scanify AI.",
+        content: (
+            <div className="event-modal-rich-content text-start">
+                <div className="mb-4">
+                    <h4 className="fw-bold text-dark mb-2" style={{ fontSize: '1.25rem' }}>About the Client:</h4>
+                    <p className="text-secondary mb-0" style={{ lineHeight: '1.75', fontSize: '1.02rem' }}>
+                        Rassense Private Limited is one of India's largest domestically owned food services and contract catering companies, delivering workplace dining solutions across corporate, industrial, healthcare, educational, and institutional sectors. With operations spanning across India and over 3,25,000 meals served daily, Rassense focuses on operational excellence, technology-driven processes, and high-quality service delivery.
+                    </p>
+                </div>
+
+                <div className="mb-4">
+                    <h4 className="fw-bold text-dark mb-2" style={{ fontSize: '1.25rem' }}>The Challenge:</h4>
+                    <p className="text-secondary mb-2" style={{ lineHeight: '1.75', fontSize: '1.02rem' }}>
+                        Managing large volumes of supplier invoices requires accurate verification against Purchase Orders (POs) and Goods Receipt Notes (GRNs).
+                    </p>
+                    <p className="text-secondary mb-2" style={{ lineHeight: '1.75', fontSize: '1.02rem' }}>
+                        Manual invoice verification can create operational challenges, including:
+                    </p>
+                    <ul className="ps-4 mb-3 text-secondary" style={{ lineHeight: '1.8', fontSize: '1.02rem' }}>
+                        <li>Time-consuming invoice verification processes.</li>
+                        <li>Manual comparison of invoice, PO, and GRN details.</li>
+                        <li>Difficulty identifying quantity and pricing discrepancies.</li>
+                        <li>Delays in invoice approval and posting.</li>
+                        <li>Increased risk of duplicate invoices and data entry errors.</li>
+                        <li>Limited visibility into invoice processing status.</li>
+                    </ul>
+                    <p className="text-secondary mb-0" style={{ lineHeight: '1.75', fontSize: '1.02rem' }}>
+                        Rassense required an intelligent automation solution integrated with SAP S/4HANA to streamline its Accounts Payable operations.
+                    </p>
+                </div>
+
+                <div className="mb-4">
+                    <h4 className="fw-bold text-dark mb-2" style={{ fontSize: '1.25rem' }}>The Solution: Kodivian Scanify AI</h4>
+                    <p className="text-secondary mb-2" style={{ lineHeight: '1.75', fontSize: '1.02rem' }}>
+                        Kodivian Technologies introduced Scanify AI, an intelligent document processing and automation platform designed to automate invoice verification and three-way matching with SAP S/4HANA.
+                    </p>
+                    <p className="text-secondary mb-3" style={{ lineHeight: '1.75', fontSize: '1.02rem' }}>
+                        The solution covers the following key capabilities:
+                    </p>
+
+                    <div className="p-3 mb-3 rounded-3" style={{ backgroundColor: '#faf5ff', borderLeft: '4px solid #6A057F' }}>
+                        <h5 className="fw-bold mb-2" style={{ color: '#4a0559', fontSize: '1.1rem' }}>1. AI-Powered Invoice Data Extraction:</h5>
+                        <p className="text-secondary mb-0" style={{ lineHeight: '1.7', fontSize: '1rem' }}>
+                            Upload supplier invoices in PDF, scanned PDF, image, and handwritten formats. Extract invoice header and line-item information using OCR and AI. Identify vendor details, invoice numbers, dates, PO numbers, quantities, and amounts.
+                        </p>
+                    </div>
+
+                    <div className="p-3 mb-3 rounded-3" style={{ backgroundColor: '#faf5ff', borderLeft: '4px solid #6A057F' }}>
+                        <h5 className="fw-bold mb-2" style={{ color: '#4a0559', fontSize: '1.1rem' }}>2. SAP S/4HANA Integration:</h5>
+                        <p className="text-secondary mb-0" style={{ lineHeight: '1.7', fontSize: '1rem' }}>
+                            Retrieve Purchase Order details directly from SAP. Retrieve Goods Receipt Note (GRN) information through APIs. Validate vendor and procurement information. Synchronize relevant SAP data for invoice verification.
+                        </p>
+                    </div>
+
+                    <div className="p-3 mb-3 rounded-3" style={{ backgroundColor: '#faf5ff', borderLeft: '4px solid #6A057F' }}>
+                        <h5 className="fw-bold mb-2" style={{ color: '#4a0559', fontSize: '1.1rem' }}>3. Automated Three-Way Matching:</h5>
+                        <p className="text-secondary mb-2" style={{ lineHeight: '1.7', fontSize: '1rem' }}>
+                            Scanify AI compares three critical business documents:
+                        </p>
+                        <ul className="ps-4 mb-2 text-secondary" style={{ lineHeight: '1.7', fontSize: '1rem' }}>
+                            <li>Supplier Invoice</li>
+                            <li>Purchase Order (PO)</li>
+                            <li>Goods Receipt Note (GRN)</li>
+                        </ul>
+                        <p className="text-secondary mb-0" style={{ lineHeight: '1.7', fontSize: '1rem' }}>
+                            The system validates quantities, unit prices, item descriptions, and matching tolerances to identify discrepancies and matching results.
+                        </p>
+                    </div>
+
+                    <div className="p-3 mb-3 rounded-3" style={{ backgroundColor: '#faf5ff', borderLeft: '4px solid #6A057F' }}>
+                        <h5 className="fw-bold mb-2" style={{ color: '#4a0559', fontSize: '1.1rem' }}>4. Exception Management:</h5>
+                        <p className="text-secondary mb-0" style={{ lineHeight: '1.7', fontSize: '1rem' }}>
+                            Identify quantity and price mismatches. Detect missing PO and GRN records. Display invoice, PO, and GRN details side by side. Enable users to review exceptions and track actions. Maintain an audit trail of user activities.
+                        </p>
+                    </div>
+
+                    <div className="p-3 mb-3 rounded-3" style={{ backgroundColor: '#faf5ff', borderLeft: '4px solid #6A057F' }}>
+                        <h5 className="fw-bold mb-2" style={{ color: '#4a0559', fontSize: '1.1rem' }}>5. Automated SAP Invoice Posting:</h5>
+                        <p className="text-secondary mb-0" style={{ lineHeight: '1.7', fontSize: '1rem' }}>
+                            Once invoices are reviewed and approved, the solution supports automated invoice posting to SAP S/4HANA, including posting status synchronization and SAP document reference tracking.
+                        </p>
+                    </div>
+                </div>
+
+                <div className="mb-4">
+                    <h4 className="fw-bold text-dark mb-2" style={{ fontSize: '1.25rem' }}>Business Benefits:</h4>
+                    <p className="text-secondary mb-2" style={{ lineHeight: '1.75', fontSize: '1.02rem' }}>
+                        The proposed solution is designed to help Rassense achieve:
+                    </p>
+                    <ul className="ps-4 mb-3 text-secondary" style={{ lineHeight: '1.8', fontSize: '1.02rem' }}>
+                        <li>Reduced manual invoice verification effort.</li>
+                        <li>Improved invoice data extraction accuracy.</li>
+                        <li>Faster Accounts Payable processing.</li>
+                        <li>Consistent PO and GRN validation.</li>
+                        <li>Early identification of invoice discrepancies.</li>
+                        <li>Improved financial governance and audit visibility.</li>
+                        <li>Streamlined invoice approval and posting workflows.</li>
+                    </ul>
+                </div>
+            </div>
+        ),
+        description: `About the Client:
+Rassense Private Limited is one of India's largest domestically owned food services and contract catering companies, delivering workplace dining solutions across corporate, industrial, healthcare, educational, and institutional sectors. With operations spanning across India and over 3,25,000 meals served daily, Rassense focuses on operational excellence, technology-driven processes, and high-quality service delivery.
+
+The Challenge:
+Managing large volumes of supplier invoices requires accurate verification against Purchase Orders (POs) and Goods Receipt Notes (GRNs).
+Manual invoice verification can create operational challenges, including:
+• Time-consuming invoice verification processes.
+• Manual comparison of invoice, PO, and GRN details.
+• Difficulty identifying quantity and pricing discrepancies.
+• Delays in invoice approval and posting.
+• Increased risk of duplicate invoices and data entry errors.
+• Limited visibility into invoice processing status.
+
+Rassense required an intelligent automation solution integrated with SAP S/4HANA to streamline its Accounts Payable operations.
+
+The Solution: Kodivian Scanify AI
+Kodivian Technologies introduced Scanify AI, an intelligent document processing and automation platform designed to automate invoice verification and three-way matching with SAP S/4HANA.
+The solution covers the following key capabilities:
+
+1. AI-Powered Invoice Data Extraction:
+Upload supplier invoices in PDF, scanned PDF, image, and handwritten formats. Extract invoice header and line-item information using OCR and AI. Identify vendor details, invoice numbers, dates, PO numbers, quantities, and amounts.
+
+2. SAP S/4HANA Integration:
+Retrieve Purchase Order details directly from SAP. Retrieve Goods Receipt Note (GRN) information through APIs. Validate vendor and procurement information. Synchronize relevant SAP data for invoice verification.
+
+3. Automated Three-Way Matching:
+Scanify AI compares three critical business documents:
+• Supplier Invoice
+• Purchase Order (PO)
+• Goods Receipt Note (GRN)
+The system validates quantities, unit prices, item descriptions, and matching tolerances to identify discrepancies and matching results.
+
+4. Exception Management:
+Identify quantity and price mismatches. Detect missing PO and GRN records. Display invoice, PO, and GRN details side by side. Enable users to review exceptions and track actions. Maintain an audit trail of user activities.
+
+5. Automated SAP Invoice Posting:
+Once invoices are reviewed and approved, the solution supports automated invoice posting to SAP S/4HANA, including posting status synchronization and SAP document reference tracking.
+
+Business Benefits:
+The proposed solution is designed to help Rassense achieve:
+• Reduced manual invoice verification effort.
+• Improved invoice data extraction accuracy.
+• Faster Accounts Payable processing.
+• Consistent PO and GRN validation.
+• Early identification of invoice discrepancies.
+• Improved financial governance and audit visibility.
+• Streamlined invoice approval and posting workflows.`,
+        deliverables: [
+            "AI-Powered Invoice Data Extraction: Automated extraction from PDF, scans, images, and handwritten invoices.",
+            "SAP S/4HANA Live Integration: Direct API integration for real-time PO & GRN retrieval and validation.",
+            "Automated Three-Way Matching: Algorithmic comparison of Supplier Invoice, PO, and GRN across quantities, rates, and tolerances.",
+            "Intelligent Exception Management: Side-by-side comparison, mismatch flagging, and complete audit trail.",
+            "Automated SAP Invoice Posting: Direct posting into SAP S/4HANA with synchronized document references.",
+            "Enterprise Financial Governance: Significant reduction in cycle time and complete elimination of duplicate invoices."
+        ],
+        mainImage: rassenseBanner,
+        photos: [
+            rassenseBanner,
+            rassenseLogo,
+            scanifyLogo1
+        ]
+    },
     {
         id: "bahwan-cybertek-partnership",
         title: "Strategic Reseller Partnership: Kodivian Technologies & Bahwan Cybertek",
@@ -341,8 +513,8 @@ const Blog = () => {
             {/* Other Events Grid */}
             <Container className="py-5">
                 <div className="text-center mb-5">
-                    <h2 className="fw-bold text-dark-purple">Corporate Events & Summits</h2>
-                    <p className="text-muted">A glimpse of our corporate culture</p>
+                    <h2 className="fw-bold text-dark-purple">Corporate Events, Summits & Case Studies</h2>
+                    <p className="text-muted">A glimpse of our enterprise partnerships, technological milestones, and corporate culture</p>
                 </div>
 
                 <Row className="g-4 justify-content-center">
@@ -451,7 +623,13 @@ const Blog = () => {
                                 <hr className="my-3" style={{ opacity: 0.15 }} />
                             </div>
 
-                            <p className="event-modal-description">{activeEvent.description}</p>
+                            {activeEvent.content ? (
+                                <div className="mb-4">
+                                    {activeEvent.content}
+                                </div>
+                            ) : (
+                                <p className="event-modal-description">{activeEvent.description}</p>
+                            )}
 
                             {activeEvent.deliverables && activeEvent.deliverables.length > 0 && (
                                 <div className="event-modal-deliverables mb-4">

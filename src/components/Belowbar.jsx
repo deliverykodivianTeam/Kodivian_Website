@@ -39,38 +39,40 @@ const Belowbar = () => {
       {/* INLINE CSS FIXES */}
       <style>
         {`
-        .contact-row {
+        .contact-list {
           display: flex !important;
-          flex-direction: row !important;
-          align-items: flex-start !important;
-          gap: 15px !important;
+          flex-direction: column !important;
+          gap: 14px !important;
           margin-top: 20px;
         }
 
-        .contact-icons {
-          display: flex;
-          flex-direction: column;
-          gap: 27px;
-          min-width: 26px;
+        .contact-item {
+          display: flex !important;
+          align-items: flex-start !important;
+          gap: 14px !important;
           color: #ffffff !important;
         }
 
-        .contact-texts {
+        .contact-item-icon {
+          width: 22px;
+          min-width: 22px;
           display: flex;
-          flex-direction: column;
-          gap: 16px;
+          align-items: center;
+          justify-content: center;
+          margin-top: 2px;
           color: #ffffff !important;
+        }
+
+        .contact-item-text {
+          margin: 0 !important;
+          color: #ffffff !important;
+          font-size: 15px;
+          line-height: 1.45;
         }
 
         @media (max-width: 768px) {
-          .contact-row {
-            flex-direction: row !important;
-            align-items: flex-start !important;
-          }
-          .contact-texts {
+          .contact-item-text {
             font-size: 14px !important;
-            gap: 13px;
-            color: #ffffff !important;
           }
         }
 
@@ -141,21 +143,34 @@ const Belowbar = () => {
               </Link>
             </div>
 
-            {/* ⭐ CONTACT ROW FIXED ⭐ */}
-            <div className="contact-row">
-
-              <div className="contact-icons">
-                <FaLocationArrow className="fs-5" />
-                <FaPhone className="fs-5" />
-                <FaEnvelope className="fs-5" />
+            {/* CONTACT INFO LIST */}
+            <div className="contact-list">
+              <div className="contact-item">
+                <div className="contact-item-icon">
+                  <FaLocationArrow className="fs-5" />
+                </div>
+                <p className="contact-item-text">
+                  Meenakshi Towers, No.13 Rajamannar St, T Nagar, Chennai, 600017
+                </p>
               </div>
 
-              <div className="contact-texts">
-                <p className="mb-0 text-white">Meenakshi Towers, No.13 Rajamannar St, T Nagar, Chennai, 600017</p>
-                <p className="mb-0 text-white">+91 8870435343</p>
-                <p className="mb-0 text-white">vijaysabari.m@kodivian.com</p>
+              <div className="contact-item">
+                <div className="contact-item-icon">
+                  <FaPhone className="fs-5" />
+                </div>
+                <p className="contact-item-text">
+                  +91 8870435343
+                </p>
               </div>
 
+              <div className="contact-item">
+                <div className="contact-item-icon">
+                  <FaEnvelope className="fs-5" />
+                </div>
+                <p className="contact-item-text">
+                  vijaysabari.m@kodivian.com
+                </p>
+              </div>
             </div>
 
 
@@ -176,15 +191,16 @@ const Belowbar = () => {
 
             <div className="col-6 col-sm-4 col-lg mb-4">
               <h5 className="text-custom-white-900 fw-bold mb-3">PRODUCT</h5>
-              <a href="/scanify" className="text-custom-white-300 d-block">Scanify</a>
-              <a href="/processbuilder" className="text-custom-white-300 d-block">Process Builder</a>
+              <a href="/scanify" className="text-custom-white-300 d-block">Scanify AI (AP/AR)</a>
+              <a href="/rfq-to-po" className="text-custom-white-300 d-block">Scanify AI (RFQ to PO)</a>
+              <a href="/processbuilder" className="text-custom-white-300 d-block">Low-Code / No-Code Platform</a>
             </div>
 
             <div className="col-6 col-sm-4 col-lg mb-4">
               <h5 className="text-custom-white-900 fw-bold mb-3">SERVICES</h5>
-              <a className="text-custom-white-300 d-block" href="/scanify">Artificial Intelligence</a>
-              <a className="text-custom-white-300 d-block" href="/processbuilder">Business Process Management</a>
-              <a className="text-custom-white-300 d-block" href="/services">Robotic Process Automation</a>
+              <a className="text-custom-white-300 d-block" href="/services#core-solutions">AP / AR Automation</a>
+              <a className="text-custom-white-300 d-block" href="/services#core-solutions">RFQ to PO Procurement</a>
+              <a className="text-custom-white-300 d-block" href="/services#core-solutions">Low-Code Process Automation</a>
             </div>
 
             <div className="col-6 col-sm-4 col-lg mb-4">

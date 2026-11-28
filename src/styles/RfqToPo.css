@@ -1,0 +1,406 @@
+/* src/styles/RfqToPo.css - Scanify AI RFQ to PO Automation Styles */
+:root {
+  --rfq-primary: #8A2BE2;
+  --rfq-primary-dark: #6A057F;
+  --rfq-primary-light: #9400d3;
+  --rfq-accent-bg: #f5f0fa;
+  --rfq-text-dark: #1e1e24;
+  --rfq-text-muted: #6c757d;
+  --rfq-border: #e6ddfa;
+  --rfq-card-shadow: 0 10px 30px rgba(106, 5, 127, 0.08);
+}
+
+.rfq-page {
+  font-family: 'Roboto', sans-serif;
+  color: var(--rfq-text-dark);
+  background-color: #fdfdfd;
+  min-height: 100vh;
+  display: block;
+  position: relative;
+  z-index: 1;
+}
+
+/* Violet Text Utility */
+.rfq-violet-text {
+  color: var(--rfq-primary-dark) !important;
+}
+
+.rfq-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #f3e8ff;
+  color: #6A057F;
+  padding: 6px 16px;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* Secondary Header */
+.rfq-hero-secondary {
+  background: linear-gradient(180deg, #ffffff 0%, #faf7fe 100%);
+  border-bottom: 1px solid var(--rfq-border);
+}
+
+.rfq-hero-title {
+  color: #1a1a2e;
+  line-height: 1.15;
+}
+
+/* Hero Section */
+.rfq-hero {
+  position: relative;
+  background: radial-gradient(circle at 10% 20%, rgba(138, 43, 226, 0.04) 0%, rgba(255, 255, 255, 1) 90%);
+}
+
+.rfq-hero-img-card {
+  position: relative;
+  border-radius: 20px;
+  background: #ffffff;
+  padding: 16px;
+  box-shadow: 0 20px 45px rgba(106, 5, 127, 0.12);
+  border: 1px solid var(--rfq-border);
+  transition: transform 0.4s ease;
+}
+
+.rfq-hero-img-card:hover {
+  transform: translateY(-4px);
+}
+
+.rfq-hero-img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+.rfq-floating-badge {
+  position: absolute;
+  background: #ffffff;
+  border: 1px solid var(--rfq-border);
+  border-radius: 12px;
+  padding: 8px 14px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 5;
+}
+
+.rfq-floating-badge.badge-top {
+  top: -12px;
+  right: 20px;
+}
+
+.rfq-floating-badge.badge-bottom {
+  bottom: -14px;
+  left: 20px;
+}
+
+/* Stat Counters */
+.rfq-stat-card {
+  background: #ffffff;
+  border: 1px solid var(--rfq-border);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: var(--rfq-card-shadow);
+}
+
+.rfq-stat-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--rfq-primary);
+}
+
+.rfq-stat-num {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--rfq-primary-dark);
+  margin-bottom: 4px;
+}
+
+.rfq-stat-label {
+  font-size: 0.9rem;
+  color: var(--rfq-text-muted);
+  margin-bottom: 0;
+  font-weight: 500;
+}
+
+/* Pain vs Solution Comparison */
+.rfq-compare-section {
+  background-color: #faf8fd;
+}
+
+.rfq-pain-card {
+  background: #ffffff;
+  border: 1px solid #fed7d7;
+  border-radius: 18px;
+  padding: 30px;
+  height: 100%;
+  box-shadow: 0 8px 25px rgba(229, 62, 62, 0.06);
+}
+
+.rfq-solution-card {
+  background: linear-gradient(145deg, #ffffff 0%, #f6f0fd 100%);
+  border: 2px solid #8A2BE2;
+  border-radius: 18px;
+  padding: 30px;
+  height: 100%;
+  box-shadow: 0 12px 35px rgba(106, 5, 127, 0.12);
+  position: relative;
+}
+
+.rfq-compare-list {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 20px;
+  margin-bottom: 0;
+}
+
+.rfq-compare-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Process Steps */
+.rfq-step-card {
+  background: #ffffff;
+  border: 1px solid var(--rfq-border);
+  border-radius: 18px;
+  padding: 26px 22px;
+  position: relative;
+  transition: all 0.3s ease;
+  height: 100%;
+  box-shadow: var(--rfq-card-shadow);
+}
+
+.rfq-step-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--rfq-primary);
+  box-shadow: 0 14px 35px rgba(106, 5, 127, 0.15);
+}
+
+.rfq-step-badge {
+  display: inline-block;
+  background: #6A057F;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 4px 14px;
+  border-radius: 20px;
+  margin-bottom: 14px;
+}
+
+/* Comparative Bid Table Simulation */
+.rfq-matrix-card {
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid var(--rfq-border);
+  box-shadow: 0 15px 40px rgba(106, 5, 127, 0.09);
+  overflow: hidden;
+}
+
+.rfq-matrix-table {
+  width: 100%;
+  margin-bottom: 0;
+}
+
+.rfq-matrix-table th {
+  background: #f7f3fc;
+  color: #4a154b;
+  font-weight: 700;
+  padding: 16px 20px;
+  border-bottom: 2px solid var(--rfq-border);
+}
+
+.rfq-matrix-table td {
+  padding: 16px 20px;
+  vertical-align: middle;
+  border-bottom: 1px solid #f0eaf8;
+  font-size: 0.95rem;
+}
+
+.rfq-winning-row {
+  background-color: #faf5ff !important;
+  border-left: 4px solid #6A057F;
+}
+
+/* Extractable Fields */
+.rfq-field-group {
+  background: #ffffff;
+  border: 1px solid var(--rfq-border);
+  border-radius: 16px;
+  padding: 24px;
+  height: 100%;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+}
+
+.rfq-field-pill {
+  font-size: 0.85rem;
+  background-color: #f7f2fc;
+  color: #3b1443;
+  border: 1px solid #e5daf3;
+  border-radius: 50px;
+  padding: 6px 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.rfq-field-pill:hover {
+  background-color: #6A057F;
+  color: #ffffff;
+  border-color: #6A057F;
+}
+
+/* Feature Grid */
+.rfq-feature-card {
+  background: #ffffff;
+  border: 1px solid var(--rfq-border);
+  border-radius: 18px;
+  padding: 28px;
+  height: 100%;
+  transition: all 0.3s ease;
+  box-shadow: var(--rfq-card-shadow);
+}
+
+.rfq-feature-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--rfq-primary);
+  box-shadow: 0 16px 36px rgba(106, 5, 127, 0.14);
+}
+
+.rfq-feature-icon-wrapper {
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #6A057F 0%, #8A2BE2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+/* ROI Section */
+.rfq-roi-container {
+  background: linear-gradient(135deg, #241433 0%, #150a21 100%);
+  border-radius: 24px;
+  padding: 48px;
+  color: #ffffff;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.rfq-roi-slider {
+  accent-color: #a855f7;
+  width: 100%;
+  height: 6px;
+  border-radius: 5px;
+  background: #47325b;
+  outline: none;
+}
+
+.rfq-roi-results {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 32px;
+}
+
+/* Integrations */
+.rfq-integrations-section {
+  background-color: #ffffff;
+  border-top: 1px solid var(--rfq-border);
+  border-bottom: 1px solid var(--rfq-border);
+}
+
+.rfq-integration-logo-card {
+  background: #ffffff;
+  border: 1px solid #eee;
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 90px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.rfq-integration-logo-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--rfq-primary);
+  box-shadow: 0 8px 20px rgba(106, 5, 127, 0.1);
+}
+
+.rfq-integration-logo-img {
+  max-height: 48px;
+  max-width: 120px;
+  object-fit: contain;
+}
+
+/* CTA Banner */
+.rfq-cta-banner {
+  background: linear-gradient(135deg, #6A057F 0%, #4a0359 100%) !important;
+  border-radius: 24px;
+  padding: 60px 40px;
+  color: #ffffff !important;
+  box-shadow: 0 20px 45px rgba(106, 5, 127, 0.25);
+}
+
+.rfq-cta-banner h2 {
+  color: #ffffff !important;
+}
+
+.rfq-cta-banner p,
+.rfq-cta-banner .lead {
+  color: #ffffff !important;
+  opacity: 0.95 !important;
+}
+
+/* Query Form Box */
+.rfq-query-box {
+  background: #ffffff;
+  border: 1px solid var(--rfq-border);
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.rfq-close-query {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  background: transparent;
+  border: none;
+  font-size: 26px;
+  color: #888;
+  cursor: pointer;
+}
+
+.rfq-close-query:hover {
+  color: #000;
+}
+
+@media (max-width: 768px) {
+  .rfq-roi-container {
+    padding: 28px 20px;
+  }
+  .rfq-cta-banner {
+    padding: 40px 20px;
+  }
+}

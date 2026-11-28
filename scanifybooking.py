@@ -224,8 +224,7 @@ SENDER_NAME = "Kodivian Technologies"
 INTERNAL_EMAILS = [
     "vijaysabari.m@kodivian.com",
     "preethi.jb@kodivian.com",
-    "kaviya.arivaratharaj@kodivian.com",
-    "manoranjan.ks@kodivian.com"
+    "kaviya.arivaratharaj@kodivian.com"
 ]
 
 # ------------------------------------------------------------------
@@ -768,12 +767,12 @@ def send_customer_acknowledgement(
 
               <!-- ═══════ SIGNATURE BLOCK ═══════ -->
               <p style="font-size: 15px; color: #64748b; margin: 0 0 8px 0;">Warm regards,</p>
-              <p style="font-size: 16px; font-weight: 700; color: #1E3A8A; margin: 0 0 2px 0;">Manoranjan KS</p>
-              <p style="font-size: 14px; color: #2563EB; margin: 0 0 2px 0;">Business Analyst | Enterprise Solution Architecture</p>
+              <p style="font-size: 16px; font-weight: 700; color: #1E3A8A; margin: 0 0 2px 0;">Team Kodivian</p>
+              <p style="font-size: 14px; color: #2563EB; margin: 0 0 2px 0;">Enterprise Solution Architecture</p>
               <p style="font-size: 14px; font-weight: 600; color: #1e293b; margin: 0 0 12px 0;">Kodivian Technologies LLP</p>
               
               <p style="font-size: 13.5px; color: #475569; margin: 0;">
-                ✉️ Email: <a href="mailto:manoranjan.ks@kodivian.com" style="color: #2563EB; font-weight: 600; text-decoration: none;">manoranjan.ks@kodivian.com</a><br>
+                ✉️ Email: <a href="mailto:vijaysabari.m@kodivian.com" style="color: #2563EB; font-weight: 600; text-decoration: none;">vijaysabari.m@kodivian.com</a><br>
                 🌐 Website: <a href="https://www.kodivian.com" style="color: #2563EB; font-weight: 600; text-decoration: none;">www.kodivian.com</a>
               </p>
             </td>
